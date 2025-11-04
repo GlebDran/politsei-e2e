@@ -1,0 +1,17 @@
+# secrets & local
+.env
+.env.*
+
+# playwright artifacts
+test-results/
+playwright-report/
+blob-report/
+videos/
+
+# IDE
+.vs/
+.idea/
+
+# misc
+*.log
+*.zip
